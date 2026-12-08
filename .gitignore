@@ -1,0 +1,10 @@
+node_modules/
+*.local
+dist/
+dist-ssr/
+.vite/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
